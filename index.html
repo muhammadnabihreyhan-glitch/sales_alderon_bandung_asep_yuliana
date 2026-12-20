@@ -25,86 +25,31 @@ body{background:#FBF8F2;color:#111827;overflow-x:hidden}
 ::-webkit-scrollbar-thumb{background:#0B3D2E;border-radius:99px}
 :focus-visible{outline:2px solid #0B3D2E;outline-offset:3px}
 
-.label{
-  font-size:11px;
-  letter-spacing:.22em;
-  text-transform:uppercase;
-  font-weight:700;
-  color:#B08D57;
-}
-.rule{
-  height:1px;
-  background:linear-gradient(90deg,#B08D57,rgba(176,141,87,0));
-}
+.label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#B08D57;}
+.rule{height:1px;background:linear-gradient(90deg,#B08D57,rgba(176,141,87,0));}
 
 /* ===== tombol ===== */
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  font-weight:700;
-  border-radius:999px;
-  transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;
-}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:999px;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;}
 .btn:hover{transform:translateY(-2px)}
-.btn-em{
-  background:#0B3D2E;
-  color:#fff;
-  box-shadow:0 12px 24px -10px rgba(11,61,46,.6);
-}
+.btn-em{background:#0B3D2E;color:#fff;box-shadow:0 12px 24px -10px rgba(11,61,46,.6);}
 .btn-em:hover{background:#0F5240}
-.btn-line{
-  border:1.5px solid #111827;
-  color:#111827;
-  background:transparent;
-}
+.btn-line{border:1.5px solid #111827;color:#111827;background:transparent;}
 .btn-line:hover{background:#111827;color:#fff}
-.btn-wa{
-  background:linear-gradient(135deg,#22C063,#128C46);
-  color:#fff;
-  box-shadow:0 12px 24px -10px rgba(18,140,70,.6);
-}
+.btn-wa{background:linear-gradient(135deg,#22C063,#128C46);color:#fff;box-shadow:0 12px 24px -10px rgba(18,140,70,.6);}
 .btn-wa:hover{filter:brightness(1.07);box-shadow:0 16px 28px -10px rgba(18,140,70,.7)}
 .btn-white{background:#fff;color:#0B3D2E}
 .btn-white:hover{background:#F7F7F5}
 
 /* ===== navigasi ===== */
-.nav a{
-  position:relative;
-  font-weight:600;
-  font-size:14px;
-  color:#374151;
-  padding:8px 2px;
-  transition:color .2s;
-}
-.nav a::after{
-  content:"";
-  position:absolute;
-  left:0;bottom:2px;
-  width:0;height:1.5px;
-  background:#B08D57;
-  transition:width .3s ease;
-}
+.nav a{position:relative;font-weight:600;font-size:14px;color:#374151;padding:8px 2px;transition:color .2s;}
+.nav a::after{content:"";position:absolute;left:0;bottom:2px;width:0;height:1.5px;background:#B08D57;transition:width .3s ease;}
 .nav a:hover{color:#0B3D2E}
 .nav a:hover::after{width:100%}
 
 /* ===== hero ===== */
-.hero-bg{
-  background:
-    radial-gradient(60% 80% at 100% 0%,rgba(176,141,87,.26),transparent 60%),
-    radial-gradient(70% 70% at 0% 100%,rgba(11,61,46,.14),transparent 60%),
-    linear-gradient(180deg,#E6EFE9 0%,#F6EEDD 100%);
-}
-.hero-photo{
-  background:linear-gradient(140deg,#E6EAE6 0%,#F3F5F2 55%,#D9DFD9 100%);
-}
-.hero-photo::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:repeating-linear-gradient(115deg,transparent 0 24px,rgba(11,61,46,.05) 24px 25px);
-}
+.hero-bg{background:radial-gradient(60% 80% at 100% 0%,rgba(176,141,87,.26),transparent 60%),radial-gradient(70% 70% at 0% 100%,rgba(11,61,46,.14),transparent 60%),linear-gradient(180deg,#E6EFE9 0%,#F6EEDD 100%);}
+.hero-photo{background:linear-gradient(140deg,#E6EAE6 0%,#F3F5F2 55%,#D9DFD9 100%);}
+.hero-photo::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 24px,rgba(11,61,46,.05) 24px 25px);}
 .float-card{animation:floaty 5s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 
@@ -113,54 +58,24 @@ body{background:#FBF8F2;color:#111827;overflow-x:hidden}
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* ===== keunggulan ===== */
-.perk{
-  background:#fff;
-  border:1px solid #E6DCC6;
-  border-radius:24px;
-  transition:transform .35s ease,box-shadow .35s ease,border-color .35s;
-}
+.perk{background:#fff;border:1px solid #E6DCC6;border-radius:24px;transition:transform .35s ease,box-shadow .35s ease,border-color .35s;}
 .perk:hover{transform:translateY(-4px);box-shadow:0 20px 40px -22px rgba(17,24,39,.2);border-color:#B08D57}
 
 /* ===== pill filter ===== */
-.pill{
-  font-size:13px;
-  font-weight:600;
-  padding:10px 20px;
-  border-radius:999px;
-  border:1px solid #D1D5DB;
-  background:#fff;
-  color:#374151;
-  transition:all .25s ease;
-}
+.pill{font-size:13px;font-weight:600;padding:10px 20px;border-radius:999px;border:1px solid #D1D5DB;background:#fff;color:#374151;transition:all .25s ease;}
 .pill:hover{border-color:#0B3D2E;color:#0B3D2E}
 .pill.on{background:#0B3D2E;border-color:#0B3D2E;color:#fff}
 
 /* ===== card produk ===== */
-.card{
-  background:#fff;
-  border:1px solid #E6DCC6;
-  border-radius:24px;
-  overflow:hidden;
-  box-shadow:0 2px 24px -6px rgba(17,24,39,.08);
-  transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease;
-}
+.card{background:#fff;border:1px solid #E6DCC6;border-radius:24px;overflow:hidden;box-shadow:0 2px 24px -6px rgba(17,24,39,.08);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease;}
 .card:hover{transform:translateY(-8px);box-shadow:0 36px 64px -26px rgba(17,24,39,.28)}
 .card img{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
 .card:hover img{transform:scale(1.08)}
 .ph{background:linear-gradient(135deg,#E9ECE8 0%,#F5F6F3 55%,#DDE2DC 100%)}
-.ph::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:repeating-linear-gradient(90deg,transparent 0 26px,rgba(11,61,46,.045) 26px 27px);
-}
+.ph::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 26px,rgba(11,61,46,.045) 26px 27px);}
 
 /* ===== reveal ===== */
-.rv{
-  opacity:0;
-  transform:translateY(26px);
-  transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);
-}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);}
 .rv.in{opacity:1;transform:none}
 
 .fab{animation:floaty 4s ease-in-out infinite}
@@ -223,16 +138,17 @@ body{background:#FBF8F2;color:#111827;overflow-x:hidden}
         <span class="absolute inset-0 grid place-items-center text-center px-6 text-[13px] tracking-[.2em] font-semibold text-em/40 z-10">[ FOTO HERO ]</span>
         <img id="hero" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-20" onerror="this.remove()">
       </div>
-      <div class="float-card absolute z-30 -bottom-0 left-3 right-3 sm:-bottom-7 sm:-left-8 sm:right-auto sm:w-[330px]">
-        <div class="bg-white rounded-[24px] border border-gray-200 shadow-lift p-5">
-          <p class="label">PROMO BERJALAN</p>
-          <p class="font-serif font-semibold text-[20px] mt-1.5">Sep - Okt 2026</p>
-          <div class="rule w-full my-4"></div>
-          <div class="grid grid-cols-2 gap-3">
-            <div><p class="font-serif font-bold text-[26px] text-em leading-none">11</p><p class="text-[12px] text-gray-500 mt-1.5">Produk</p></div>
-            <div><p class="font-serif font-bold text-[26px] text-em leading-none whitespace-nowrap">s/d 45%</p><p class="text-[12px] text-gray-500 mt-1.5">Diskon</p></div>
-          </div>
+      <div class="float-card absolute z-30 left-3 right-3 bottom-0 sm:-bottom-7 sm:-left-8 sm:right-auto sm:w-[320px]">
+        <div class="bg-white rounded-[24px] border border-[#E6DCC6] shadow-lift p-5">
+          <p class="label flex items-center gap-2.5"><span class="relative flex w-2.5 h-2.5"><span class="absolute inset-0 rounded-full bg-emerald-400 animate-ping opacity-70"></span><span class="relative w-2.5 h-2.5 rounded-full bg-emerald-500"></span></span>STOK READY</p>
+          <p class="font-serif font-semibold text-[22px] leading-tight mt-2.5">Konsultasi Gratis</p>
+          <p class="text-[13.5px] text-gray-500 leading-relaxed mt-1.5">Hitungan jelas sebelum pesan.</p>
+          <a data-wa="Halo Sales Alderon Bandung, saya mau konsultasi dan minta hitungan" class="btn btn-wa w-full mt-4 px-5 py-3.5 text-[14px]">Chat WA</a>
         </div>
+      </div>
+      <div class="absolute z-30 top-4 right-4 bg-white/85 backdrop-blur-md border border-white rounded-2xl shadow-soft px-4 py-3 text-right">
+        <p class="font-serif font-bold text-[22px] text-em leading-none whitespace-nowrap">s/d 45%</p>
+        <p class="text-[10.5px] tracking-[.14em] text-gray-500 mt-1.5 font-semibold whitespace-nowrap">DISKON • 9 PRODUK</p>
       </div>
     </div>
   </div>
@@ -371,14 +287,12 @@ body{background:#FBF8F2;color:#111827;overflow-x:hidden}
 <a data-wa="Halo Sales Alderon Bandung, saya mau tanya harga" class="fab btn btn-wa fixed bottom-5 right-4 sm:right-6 z-50 pl-3 pr-5 py-3 text-[14px] ring-2 ring-white"><span class="w-9 h-9 rounded-full bg-white/20 grid place-items-center text-[16px]">💬</span> Chat WA</a>
 
 <script>
-const WA='628XXXXXXXXX';
+const WA = '6285222332540';
 const FOTO = {
   hero: 'maxilon1.jpeg',
   maxilon: 'maxilon1.jpeg',
   'laserplast-gelombang': 'laserplast2.jpeg',
-  'laserplast-flat': 'laserplast2.jpeg',
   'lasercool-gelombang': 'lasercool3.jpeg',
-  'lasercool-flat': 'lasercool3.jpeg',
   'ecolite-gelombang': 'ecolite4.jpeg',
   'ecolite-trimdek': 'ecollitefiber7.jpeg',
   xtuff: 'xtuff5.jpeg',
@@ -390,9 +304,7 @@ const PP='Promo Pengambilan:', PS='Promo berlaku September 2026', BC='Bisa campu
 const P=[
 {n:'Promo Fiber Pagar Maxilon',f:'maxilon',tag:'FIBER PAGAR',s:['Tebal 0,6 mm'],l:'Harga Pricelist',h:[['','37.000 /m']],d:['Pembelian 1 roll diskon 15%','Pembelian 2-3 roll diskon 18%+4%','Pembelian 4 roll keatas diskon 20%+8%','Bisa campur warna, dan motif']},
 {n:'Laserplast Fiber Gelombang Bening',f:'laserplast-gelombang',tag:'FIBER BENING',s:['Tebal 0,75 mm • Lebar 80 cm','Panjang 1,8 m  2,1 m  2,4 m  3 m'],l:'Harga Pricelist',h:[['','53.500 /m']],d:[[PP,['20 lembar diskon 20%+10%','40 lembar diskon 20%+15%','80 lembar diskon 20%+20%','100 lembar diskon 20%+25%']],BC,PS]},
-{n:'Laserplast Flat',f:'laserplast-flat',tag:'FIBER BENING',s:['Tebal 0,75 mm • Panjang (1 roll) 20 m • Lebar 1 m'],l:'Harga Pricelist',h:[['','53.500 /m']],d:[[PP,['2 roll diskon 20%+10%','4 roll diskon 20%+15%','6 roll diskon 20%+25%']],PS]},
 {n:'Lasercool Fiber Gelombang Bening',f:'lasercool-gelombang',tag:'FIBER BENING',s:['Tebal 0,9 mm • Lebar 80 cm','Panjang 1,8 m  2,1 m  2,4 m  3 m'],l:'Harga Pricelist',h:[['','68.700 /m']],d:[[PP,['20 lembar diskon 20%+5%','40 lembar diskon 20%+7,5%','80 lembar diskon 20%+10%']],BC,PS]},
-{n:'Lasercool Flat',f:'lasercool-flat',tag:'FIBER BENING',s:['Tebal 0,9 mm • Panjang (1 roll) 20 m • Lebar 1 m'],l:'Harga Pricelist',h:[['','68.700 /m']],d:[[PP,['2 roll diskon 20%+5%','4 roll diskon 20%+8%','6 roll diskon 20%+10%']],PS]},
 {n:'Ecolite Fiber Gelombang Asbes Bening',f:'ecolite-gelombang',tag:'FIBER ASBES BENING',s:['Gelombang Roma / Bulat • Lebar 80 cm','Panjang 1,8 m  2,1 m  2,4 m  3 m'],l:'Harga Pricelist',h:[['Tebal 0,6 mm','26.000 /m'],['Tebal 0,8 mm','37.000 /m'],['Tebal 1 mm','46.500 /m'],['Tebal 1,2 mm','52.500 /m']],d:[[PP,['60 lembar diskon 20%+5%','120 lembar diskon 20%+10%','180 lembar diskon 20%+15%']],BC,PS]},
 {n:'Ecolite Trimdek 1000',f:'ecolite-trimdek',tag:'FIBER ASBES BENING',s:['Tebal 1 mm • Panjang 4, 5, 6 m • Lebar 1 m'],l:'Harga Pricelist',h:[['','120.000 /m']],d:[[PP,['60 lbr diskon 20%+3%','100 lbr diskon 20%+5%','150 lbr diskon 20%+12,5%']],PS]},
 {n:'X-tuff Atap Polycarbonate',f:'xtuff',tag:'POLYCARBONATE',s:['Tersedia 3 macam gelombang Roma, Greca, Trimdek','Warna Clear, Grey, Bronze','Ketebalan 0,7 mm • Panjang 1,8 m  2,4 m  3 m  3,6 m  4 m  4,2 m  5 m  6 m'],l:'Harga',h:[['','115.000/m']],d:[['Diskon:',DX],'Bisa jadi alternatif untuk konsumen yang ingin beli atap polycarbonate tapi harga ekonomis','Tawarin aja Xtuff']},
