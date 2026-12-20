@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SALES ALDERON BANDUNG - Promo Atap & Fiber Harga Sales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{
+  colors:{ink:'#111827',em:'#0B3D2E',em2:'#0F5240',bronze:'#B08D57',mist:'#F7F7F5',wa:'#1EB85A',wa2:'#128C46'},
+  fontFamily:{serif:['Fraunces','serif'],sans:['"Plus Jakarta Sans"','sans-serif']},
+  boxShadow:{soft:'0 2px 24px -6px rgba(17,24,39,.08)',lift:'0 30px 60px -24px rgba(17,24,39,.22)'}
+}}}
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+*{-webkit-tap-highlight-color:transparent}
+body{background:#FBF8F2;color:#111827;overflow-x:hidden}
+::selection{background:#0B3D2E;color:#fff}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:#F7F7F5}
+::-webkit-scrollbar-thumb{background:#0B3D2E;border-radius:99px}
+:focus-visible{outline:2px solid #0B3D2E;outline-offset:3px}
+
+.label{
+  font-size:11px;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  font-weight:700;
+  color:#B08D57;
+}
+.rule{
+  height:1px;
+  background:linear-gradient(90deg,#B08D57,rgba(176,141,87,0));
+}
+
+/* ===== tombol ===== */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  font-weight:700;
+  border-radius:999px;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-em{
+  background:#0B3D2E;
+  color:#fff;
+  box-shadow:0 12px 24px -10px rgba(11,61,46,.6);
+}
+.btn-em:hover{background:#0F5240}
+.btn-line{
+  border:1.5px solid #111827;
+  color:#111827;
+  background:transparent;
+}
+.btn-line:hover{background:#111827;color:#fff}
+.btn-wa{
+  background:linear-gradient(135deg,#22C063,#128C46);
+  color:#fff;
+  box-shadow:0 12px 24px -10px rgba(18,140,70,.6);
+}
+.btn-wa:hover{filter:brightness(1.07);box-shadow:0 16px 28px -10px rgba(18,140,70,.7)}
+.btn-white{background:#fff;color:#0B3D2E}
+.btn-white:hover{background:#F7F7F5}
+
+/* ===== navigasi ===== */
+.nav a{
+  position:relative;
+  font-weight:600;
+  font-size:14px;
+  color:#374151;
+  padding:8px 2px;
+  transition:color .2s;
+}
+.nav a::after{
+  content:"";
+  position:absolute;
+  left:0;bottom:2px;
+  width:0;height:1.5px;
+  background:#B08D57;
+  transition:width .3s ease;
+}
+.nav a:hover{color:#0B3D2E}
+.nav a:hover::after{width:100%}
+
+/* ===== hero ===== */
+.hero-bg{
+  background:
+    radial-gradient(60% 80% at 100% 0%,rgba(176,141,87,.26),transparent 60%),
+    radial-gradient(70% 70% at 0% 100%,rgba(11,61,46,.14),transparent 60%),
+    linear-gradient(180deg,#E6EFE9 0%,#F6EEDD 100%);
+}
+.hero-photo{
+  background:linear-gradient(140deg,#E6EAE6 0%,#F3F5F2 55%,#D9DFD9 100%);
+}
+.hero-photo::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:repeating-linear-gradient(115deg,transparent 0 24px,rgba(11,61,46,.05) 24px 25px);
+}
+.float-card{animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* ===== marquee ===== */
+.marquee{animation:marquee 40s linear infinite}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ===== keunggulan ===== */
+.perk{
+  background:#fff;
+  border:1px solid #E6DCC6;
+  border-radius:24px;
+  transition:transform .35s ease,box-shadow .35s ease,border-color .35s;
+}
+.perk:hover{transform:translateY(-4px);box-shadow:0 20px 40px -22px rgba(17,24,39,.2);border-color:#B08D57}
+
+/* ===== pill filter ===== */
+.pill{
+  font-size:13px;
+  font-weight:600;
+  padding:10px 20px;
+  border-radius:999px;
+  border:1px solid #D1D5DB;
+  background:#fff;
+  color:#374151;
+  transition:all .25s ease;
+}
+.pill:hover{border-color:#0B3D2E;color:#0B3D2E}
+.pill.on{background:#0B3D2E;border-color:#0B3D2E;color:#fff}
+
+/* ===== card produk ===== */
+.card{
+  background:#fff;
+  border:1px solid #E6DCC6;
+  border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 2px 24px -6px rgba(17,24,39,.08);
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease;
+}
+.card:hover{transform:translateY(-8px);box-shadow:0 36px 64px -26px rgba(17,24,39,.28)}
+.card img{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.card:hover img{transform:scale(1.08)}
+.ph{background:linear-gradient(135deg,#E9ECE8 0%,#F5F6F3 55%,#DDE2DC 100%)}
+.ph::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:repeating-linear-gradient(90deg,transparent 0 26px,rgba(11,61,46,.045) 26px 27px);
+}
+
+/* ===== reveal ===== */
+.rv{
+  opacity:0;
+  transform:translateY(26px);
+  transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);
+}
+.rv.in{opacity:1;transform:none}
+
+.fab{animation:floaty 4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee,.float-card,.fab{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+  .card,.card img,.btn{transition:none}
+}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<!-- 1. TOPBAR -->
+<div class="bg-[#082B21] text-[#E8D5A6]">
+  <div class="max-w-7xl mx-auto px-4 py-2.5 text-center text-[10.5px] sm:text-[12px] tracking-[.14em] font-medium leading-relaxed">
+    SALES ALDERON BANDUNG • PROMO SEPTEMBER - OKTOBER 2026 • HARGA PRICE LIST RESMI
+  </div>
+</div>
+
+<!-- 2. HEADER -->
+<header class="sticky top-0 z-50 bg-[#FBF8F2]/85 backdrop-blur-xl border-b border-[#E6DCC6]">
+  <div class="max-w-7xl mx-auto px-4 h-[68px] flex items-center justify-between gap-3">
+    <a href="#" class="flex items-center gap-3 min-w-0">
+      <span class="w-10 h-10 shrink-0 rounded-xl bg-em text-white grid place-items-center font-serif font-bold text-[20px]">A</span>
+      <span class="leading-none min-w-0">
+        <span class="block font-serif font-bold text-ink text-[16px] sm:text-[19px] whitespace-nowrap">SALES ALDERON</span>
+        <span class="block label !text-[9.5px] !tracking-[.3em] mt-1">BANDUNG</span>
+      </span>
+    </a>
+    <nav class="nav hidden md:flex items-center gap-9">
+      <a href="#katalog">Katalog</a>
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#carapesan">Cara Pesan</a>
+    </nav>
+    <a data-wa="Halo Sales Alderon Bandung, saya mau tanya harga atap & fiber" class="btn btn-wa px-5 py-3 text-[13px] sm:text-[14px] whitespace-nowrap shrink-0">Chat WA</a>
+  </div>
+</header>
+
+<!-- 3. HERO -->
+<section class="hero-bg">
+  <div class="max-w-7xl mx-auto px-4 py-14 sm:py-20 lg:py-24 grid lg:grid-cols-[1.1fr_.9fr] gap-14 lg:gap-16 items-center">
+    <div class="rv">
+      <p class="label">ATAP • FIBER • POLYCARBONATE</p>
+      <div class="rule w-20 mt-4"></div>
+      <h1 class="font-serif font-semibold text-ink text-[38px] leading-[1.08] sm:text-[56px] lg:text-[64px] mt-6 tracking-tight">Atap & Fiber Berkualitas, Langsung dari Sales Bandung.</h1>
+      <p class="mt-6 text-[16px] sm:text-[18px] leading-[1.75] text-gray-600 max-w-[540px]">Harga pricelist resmi, promo diskon bertingkat, dan stok ready. Konsultasi gratis, hitungan jelas sebelum pesan.</p>
+      <div class="flex flex-col sm:flex-row gap-3 mt-9">
+        <a href="#katalog" class="btn btn-em px-8 py-4 text-[15px]">Lihat Katalog</a>
+        <a data-wa="Halo, saya mau pesan atap, boleh info harga & stok?" class="btn btn-line px-8 py-4 text-[15px]">Chat WA</a>
+      </div>
+      <ul class="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-[13.5px] font-medium text-gray-600">
+        <li class="flex items-center gap-2"><span class="text-em font-bold">✓</span> Harga Pricelist Jelas</li>
+        <li class="flex items-center gap-2"><span class="text-em font-bold">✓</span> Diskon Bertingkat</li>
+        <li class="flex items-center gap-2"><span class="text-em font-bold">✓</span> Bisa Campur Motif</li>
+      </ul>
+    </div>
+    <div class="rv relative pb-8 sm:pb-0" style="transition-delay:.12s">
+      <div class="hero-photo relative aspect-[4/4.4] sm:aspect-[4/4.6] rounded-[32px] overflow-hidden shadow-lift border border-gray-200">
+        <span class="absolute inset-0 grid place-items-center text-center px-6 text-[13px] tracking-[.2em] font-semibold text-em/40 z-10">[ FOTO HERO ]</span>
+        <img id="hero" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-20" onerror="this.remove()">
+      </div>
+      <div class="float-card absolute z-30 -bottom-0 left-3 right-3 sm:-bottom-7 sm:-left-8 sm:right-auto sm:w-[330px]">
+        <div class="bg-white rounded-[24px] border border-gray-200 shadow-lift p-5">
+          <p class="label">PROMO BERJALAN</p>
+          <p class="font-serif font-semibold text-[20px] mt-1.5">Sep - Okt 2026</p>
+          <div class="rule w-full my-4"></div>
+          <div class="grid grid-cols-2 gap-3">
+            <div><p class="font-serif font-bold text-[26px] text-em leading-none">11</p><p class="text-[12px] text-gray-500 mt-1.5">Produk</p></div>
+            <div><p class="font-serif font-bold text-[26px] text-em leading-none whitespace-nowrap">s/d 45%</p><p class="text-[12px] text-gray-500 mt-1.5">Diskon</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. MARQUEE -->
+<div class="bg-em overflow-hidden py-4 text-white font-semibold text-[12px] sm:text-[13px] tracking-[.3em]">
+  <div class="marquee flex whitespace-nowrap gap-10 w-max">
+    <span>MAXILON • LASERPLAST • LASERCOOL • ECOLITE • X-TUFF • FLEXILON • PC TWINWALL •&nbsp;</span>
+    <span>MAXILON • LASERPLAST • LASERCOOL • ECOLITE • X-TUFF • FLEXILON • PC TWINWALL •&nbsp;</span>
+  </div>
+</div>
+
+<!-- 5. KEUNGGULAN -->
+<section id="keunggulan" class="bg-[#F1E8D8] border-y border-[#E6DCC6]">
+  <div class="max-w-7xl mx-auto px-4 py-20 sm:py-24">
+    <div class="rv flex flex-wrap items-end justify-between gap-5">
+      <div>
+        <p class="label">KEUNGGULAN</p>
+        <h2 class="font-serif font-semibold text-ink text-[30px] sm:text-[42px] leading-[1.1] mt-3 tracking-tight">Alasan Pesan di Sini</h2>
+      </div>
+      <p class="text-[14px] text-gray-500 max-w-[340px] leading-relaxed">Harga di web ini sama persis dengan pricelist sales. Tidak ada harga yang dikarang.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mt-12">
+      <div class="rv perk p-6">
+        <span class="w-11 h-11 rounded-full bg-[#D9EADF] text-[#0B3D2E] grid place-items-center font-serif text-[18px]">✓</span>
+        <p class="font-serif font-semibold text-[19px] mt-5">Harga Pricelist Jelas</p>
+        <p class="text-[13.5px] text-gray-500 leading-relaxed mt-2">Semua harga sesuai pricelist sales.</p>
+      </div>
+      <div class="rv perk p-6" style="transition-delay:.07s">
+        <span class="w-11 h-11 rounded-full bg-[#F1DFBC] text-[#7A5A2B] grid place-items-center font-serif text-[18px]">%</span>
+        <p class="font-serif font-semibold text-[19px] mt-5">Diskon Bertingkat</p>
+        <p class="text-[13.5px] text-gray-500 leading-relaxed mt-2">Diskon sesuai jumlah pengambilan.</p>
+      </div>
+      <div class="rv perk p-6" style="transition-delay:.14s">
+        <span class="w-11 h-11 rounded-full bg-[#D8E6EE] text-[#1F4E68] grid place-items-center font-serif text-[18px]">◧</span>
+        <p class="font-serif font-semibold text-[19px] mt-5">Bisa Campur Warna & Ukuran</p>
+        <p class="text-[13.5px] text-gray-500 leading-relaxed mt-2">Bisa campur warna, ukuran, dan motif.</p>
+      </div>
+      <div class="rv perk p-6" style="transition-delay:.21s">
+        <span class="w-11 h-11 rounded-full bg-[#EFD9CF] text-[#7A4332] grid place-items-center font-serif text-[18px]">◉</span>
+        <p class="font-serif font-semibold text-[19px] mt-5">Stok Ready</p>
+        <p class="text-[13.5px] text-gray-500 leading-relaxed mt-2">Harga update, stok ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. KATALOG -->
+<main id="katalog" class="bg-gradient-to-b from-[#FBF8F2] via-[#E9F1EB] to-[#FBF8F2]">
+  <div class="max-w-7xl mx-auto px-4 py-20 sm:py-28">
+    <div class="rv">
+      <p class="label">KATALOG LENGKAP</p>
+      <h2 class="font-serif font-semibold text-ink text-[34px] sm:text-[52px] leading-[1.05] mt-3 tracking-tight">Katalog Produk & Promo</h2>
+      <div class="rule w-24 mt-5"></div>
+    </div>
+    <div class="rv flex flex-wrap gap-2.5 mt-8" id="pills">
+      <button type="button" class="pill on">Semua</button>
+      <button type="button" class="pill">Fiber Pagar</button>
+      <button type="button" class="pill">Fiber Bening</button>
+      <button type="button" class="pill">Polycarbonate</button>
+    </div>
+    <div id="grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 sm:gap-8 mt-12"></div>
+    <p class="text-[13px] text-gray-400 mt-10">Foto di setiap produk adalah foto asli. Ganti file foto di folder yang sama, web otomatis pakai foto baru.</p>
+  </div>
+</main>
+
+<!-- 8. CARA PESAN -->
+<section id="carapesan" class="max-w-7xl mx-auto px-4 pb-20 sm:pb-24">
+  <div class="rv bg-gradient-to-br from-[#0B3D2E] via-[#0E4A3B] to-[#134E4A] rounded-[32px] p-7 sm:p-14 text-white relative overflow-hidden">
+    <div class="absolute -right-24 -top-24 w-80 h-80 rounded-full border border-white/10"></div>
+    <div class="absolute -right-10 -top-10 w-52 h-52 rounded-full border border-white/10"></div>
+    <div class="relative">
+      <p class="label !text-[#D9BE8A]">CARA PESAN</p>
+      <h3 class="font-serif font-semibold text-[30px] sm:text-[44px] leading-[1.1] mt-3">Cara Pesan 3 Langkah</h3>
+      <p class="text-white/70 mt-3 text-[14.5px]">Tanpa ribet, tanpa harus datang ke toko.</p>
+      <div class="grid md:grid-cols-3 gap-4 sm:gap-5 mt-10">
+        <div class="rounded-3xl bg-white/[.07] border border-white/10 p-6">
+          <p class="font-serif text-[40px] leading-none text-[#D9BE8A]">01</p>
+          <p class="font-bold text-[17px] mt-5">Pilih produk</p>
+          <p class="text-white/65 text-[14px] mt-1.5">Lihat harga & diskonnya</p>
+        </div>
+        <div class="rounded-3xl bg-white/[.07] border border-white/10 p-6">
+          <p class="font-serif text-[40px] leading-none text-[#D9BE8A]">02</p>
+          <p class="font-bold text-[17px] mt-5">Klik tombol WA</p>
+          <p class="text-white/65 text-[14px] mt-1.5">Otomatis kebuka chat</p>
+        </div>
+        <div class="rounded-3xl bg-white/[.07] border border-white/10 p-6">
+          <p class="font-serif text-[40px] leading-none text-[#D9BE8A]">03</p>
+          <p class="font-bold text-[17px] mt-5">Kirim jumlah + ukuran</p>
+          <p class="text-white/65 text-[14px] mt-1.5">Langsung dihitungin</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. CTA PENUTUP -->
+<section class="bg-gradient-to-br from-[#F3E7CF] via-[#F8F1E3] to-[#E1EEE5] border-y border-[#E2D5B8]">
+  <div class="rv max-w-3xl mx-auto px-4 py-20 sm:py-28 text-center">
+    <p class="label">KONSULTASI GRATIS</p>
+    <h2 class="font-serif font-semibold text-ink text-[32px] sm:text-[50px] leading-[1.1] mt-4 tracking-tight">Mau Dihitungkan Sesuai Kebutuhan?</h2>
+    <p class="text-[16px] text-gray-600 leading-relaxed mt-5">Kirim jumlah dan ukuran, hitungan jelas sebelum pesan.</p>
+    <a data-wa="Halo Sales Alderon Bandung, saya mau dihitungkan sesuai kebutuhan" class="btn btn-wa mt-9 px-10 py-5 text-[16px] w-full sm:w-auto">Chat WhatsApp Sekarang</a>
+  </div>
+</section>
+
+<!-- 10. FOOTER -->
+<footer class="bg-[#082B21] text-white">
+  <div class="max-w-7xl mx-auto px-4 pt-16 pb-8 grid md:grid-cols-3 gap-10">
+    <div>
+      <p class="font-serif font-bold text-[22px]">SALES ALDERON</p>
+      <p class="label !text-[#D9BE8A] mt-1">BANDUNG</p>
+      <p class="text-white/65 text-[14px] leading-relaxed mt-5 max-w-[300px]">Atap, fiber, dan polycarbonate. Harga sesuai pricelist sales.</p>
+    </div>
+    <div>
+      <p class="label !text-[#D9BE8A]">MENU</p>
+      <ul class="mt-5 space-y-3 text-[14.5px]">
+        <li><a href="#katalog" class="text-white/80 hover:text-white transition">Katalog</a></li>
+        <li><a href="#keunggulan" class="text-white/80 hover:text-white transition">Keunggulan</a></li>
+        <li><a href="#carapesan" class="text-white/80 hover:text-white transition">Cara Pesan</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="label !text-[#D9BE8A]">PROMO BERJALAN</p>
+      <p class="font-serif text-[20px] mt-5">September - Oktober 2026</p>
+      <a data-wa="Halo Sales Alderon Bandung" class="btn btn-white mt-5 px-7 py-3.5 text-[14px]">Chat WA</a>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="border-t border-white/15 py-6 text-center sm:text-left text-[12px] text-white/50">© 2026 • Harga sesuai pricelist sales</div>
+  </div>
+</footer>
+
+<!-- 11. FLOATING WA -->
+<a data-wa="Halo Sales Alderon Bandung, saya mau tanya harga" class="fab btn btn-wa fixed bottom-5 right-4 sm:right-6 z-50 pl-3 pr-5 py-3 text-[14px] ring-2 ring-white"><span class="w-9 h-9 rounded-full bg-white/20 grid place-items-center text-[16px]">💬</span> Chat WA</a>
+
+<script>
+const WA='628XXXXXXXXX';
+const FOTO = {
+  hero: 'maxilon1.jpeg',
+  maxilon: 'maxilon1.jpeg',
+  'laserplast-gelombang': 'laserplast2.jpeg',
+  'laserplast-flat': 'laserplast2.jpeg',
+  'lasercool-gelombang': 'lasercool3.jpeg',
+  'lasercool-flat': 'lasercool3.jpeg',
+  'ecolite-gelombang': 'ecolite4.jpeg',
+  'ecolite-trimdek': 'ecollitefiber7.jpeg',
+  xtuff: 'xtuff5.jpeg',
+  'xtuff-trimdek': 'xtuff5.jpeg',
+  flexilon: 'flexilon6.jpeg',
+  twinwall: 'pctwinwall8.jpeg'
+};
+const PP='Promo Pengambilan:', PS='Promo berlaku September 2026', BC='Bisa campur ukuran panjang', DX=['Pembelian 1-50 m 17,5%','Pembelian 50-100 m 20%','Pembelian 100 m lebih 22,5%'];
+const P=[
+{n:'Promo Fiber Pagar Maxilon',f:'maxilon',tag:'FIBER PAGAR',s:['Tebal 0,6 mm'],l:'Harga Pricelist',h:[['','37.000 /m']],d:['Pembelian 1 roll diskon 15%','Pembelian 2-3 roll diskon 18%+4%','Pembelian 4 roll keatas diskon 20%+8%','Bisa campur warna, dan motif']},
+{n:'Laserplast Fiber Gelombang Bening',f:'laserplast-gelombang',tag:'FIBER BENING',s:['Tebal 0,75 mm • Lebar 80 cm','Panjang 1,8 m  2,1 m  2,4 m  3 m'],l:'Harga Pricelist',h:[['','53.500 /m']],d:[[PP,['20 lembar diskon 20%+10%','40 lembar diskon 20%+15%','80 lembar diskon 20%+20%','100 lembar diskon 20%+25%']],BC,PS]},
+{n:'Laserplast Flat',f:'laserplast-flat',tag:'FIBER BENING',s:['Tebal 0,75 mm • Panjang (1 roll) 20 m • Lebar 1 m'],l:'Harga Pricelist',h:[['','53.500 /m']],d:[[PP,['2 roll diskon 20%+10%','4 roll diskon 20%+15%','6 roll diskon 20%+25%']],PS]},
+{n:'Lasercool Fiber Gelombang Bening',f:'lasercool-gelombang',tag:'FIBER BENING',s:['Tebal 0,9 mm • Lebar 80 cm','Panjang 1,8 m  2,1 m  2,4 m  3 m'],l:'Harga Pricelist',h:[['','68.700 /m']],d:[[PP,['20 lembar diskon 20%+5%','40 lembar diskon 20%+7,5%','80 lembar diskon 20%+10%']],BC,PS]},
+{n:'Lasercool Flat',f:'lasercool-flat',tag:'FIBER BENING',s:['Tebal 0,9 mm • Panjang (1 roll) 20 m • Lebar 1 m'],l:'Harga Pricelist',h:[['','68.700 /m']],d:[[PP,['2 roll diskon 20%+5%','4 roll diskon 20%+8%','6 roll diskon 20%+10%']],PS]},
+{n:'Ecolite Fiber Gelombang Asbes Bening',f:'ecolite-gelombang',tag:'FIBER ASBES BENING',s:['Gelombang Roma / Bulat • Lebar 80 cm','Panjang 1,8 m  2,1 m  2,4 m  3 m'],l:'Harga Pricelist',h:[['Tebal 0,6 mm','26.000 /m'],['Tebal 0,8 mm','37.000 /m'],['Tebal 1 mm','46.500 /m'],['Tebal 1,2 mm','52.500 /m']],d:[[PP,['60 lembar diskon 20%+5%','120 lembar diskon 20%+10%','180 lembar diskon 20%+15%']],BC,PS]},
+{n:'Ecolite Trimdek 1000',f:'ecolite-trimdek',tag:'FIBER ASBES BENING',s:['Tebal 1 mm • Panjang 4, 5, 6 m • Lebar 1 m'],l:'Harga Pricelist',h:[['','120.000 /m']],d:[[PP,['60 lbr diskon 20%+3%','100 lbr diskon 20%+5%','150 lbr diskon 20%+12,5%']],PS]},
+{n:'X-tuff Atap Polycarbonate',f:'xtuff',tag:'POLYCARBONATE',s:['Tersedia 3 macam gelombang Roma, Greca, Trimdek','Warna Clear, Grey, Bronze','Ketebalan 0,7 mm • Panjang 1,8 m  2,4 m  3 m  3,6 m  4 m  4,2 m  5 m  6 m'],l:'Harga',h:[['','115.000/m']],d:[['Diskon:',DX],'Bisa jadi alternatif untuk konsumen yang ingin beli atap polycarbonate tapi harga ekonomis','Tawarin aja Xtuff']},
+{n:'X-tuff Trimdek 1000',f:'xtuff-trimdek',tag:'POLYCARBONATE',s:['Lebar 1 m • Tebal 0,7 mm • Panjang 6 m','Warna Clear, Grey, Bronze'],l:'Harga',h:[['','135.000/m']],d:[['Diskon:',DX]]},
+{n:'Promo Fiber Pagar Flexilon - September',f:'flexilon',tag:'FIBER PAGAR',s:[],l:'Harga Pricelist',h:[['Flexilon Polos 1 mm','62.000/m, 1 roll 30 m'],['Flexilon Stripeline 0,8 mm','47.000/m, 1 roll 40 m'],['Flexilon Minimalis 0,7 mm','43.500/m, 1 roll 40 m'],['Flexilon Polos Eco 0,5 mm','31.000/m, 1 roll 40 m'],['Flexilon Cubic 0,5 mm','31.000/m, 1 roll 40 m'],['Flexilon Star 0,5 mm','31.000/m, 1 roll 40 m']],d:['Pembelian 2-3 roll diskon 18%+4%','Pembelian 4 roll keatas diskon 20%+8%','Bisa campur ukuran, warna, dan motif']},
+{n:'Program PC Twinwall Oktober 2026',f:'twinwall',tag:'PC TWINWALL',s:[],l:'Harga',h:[['Twinlite Gen 2 (5 mm) 1 roll','4.550.000'],['Solarlite (5 mm) 1 roll','3.500.000'],['Solite (4 mm) 1 roll','2.400.000']],d:['Diskon Reguler 21,5%','PEMBELIAN 5 ROLL POTONGAN 100.000 DALAM 1 INVOICE']}
+];
+const TC={'FIBER PAGAR':['#DCEBE2','#0B3D2E'],'FIBER BENING':['#D8E6EE','#1F4E68'],'FIBER ASBES BENING':['#F1E2C4','#7A5A2B'],'POLYCARBONATE':['#E1E0EE','#3B3A6B'],'PC TWINWALL':['#F0DDD3','#7A4332']};
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const li=x=>`<li class="flex gap-3 py-2.5 border-b border-dashed border-gray-300 last:border-0 text-[14px] leading-relaxed"><span class="text-em font-bold shrink-0">✓</span><span class="text-gray-700">${x}</span></li>`;
+document.getElementById('grid').innerHTML=P.map((p,i)=>{
+const c=TC[p.tag]||TC['FIBER PAGAR'];
+const one=p.h.length===1 && !p.h[0][0];
+const price=one?`<p class="text-[12.5px] text-gray-500">${p.l}: <span class="line-through text-gray-400">Rp ${p.h[0][1]}</span></p><p class="font-serif font-bold text-[28px] text-ink leading-none mt-2">Rp ${p.h[0][1]}</p>`
+:`<p class="text-[12.5px] font-bold text-gray-500">${p.l}:</p><ul class="mt-1.5">${p.h.map(r=>`<li class="flex justify-between items-baseline gap-3 py-2.5 border-b border-dashed border-gray-300 last:border-0 text-[14px]"><span class="text-gray-700">${r[0]}</span><span class="font-serif font-bold text-ink text-[17px] text-right">Rp ${r[1]}</span></li>`).join('')}</ul>`;
+const det=p.d.map(x=>Array.isArray(x)?`<div><p class="label !text-[10.5px]">${x[0]}</p><ul class="mt-1">${x[1].map(li).join('')}</ul></div>`:li(x)).join('');
+return `<article class="rv card flex flex-col" style="transition-delay:${(i%3)*.08}s">
+<div style="height:4px;background:${c[1]}"></div>
+<div class="relative aspect-[4/3] ph overflow-hidden">
+<span class="absolute z-30 top-4 left-4 px-3.5 py-1.5 rounded-full text-[10.5px] tracking-[.16em] font-bold shadow-soft" style="background:${c[0]};color:${c[1]}">${p.tag}</span>
+<span class="absolute z-10 inset-0 grid place-items-center text-center px-6 font-semibold text-em/35 text-[14px] tracking-wider">[ FOTO ${p.f.toUpperCase().replace(/-/g,' ')} ]</span>
+<img src="${FOTO[p.f]}" alt="${p.n}" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-20" onerror="this.remove()">
+</div>
+<div class="p-6 flex flex-col gap-5 flex-1">
+<h3 class="font-serif font-semibold text-[22px] leading-[1.2] text-ink">${p.n}</h3>
+${p.s.length?`<div class="space-y-1 text-[13.5px] leading-relaxed text-gray-500">${p.s.map(x=>`<p>${x}</p>`).join('')}</div>`:''}
+<div class="rounded-2xl p-5" style="background:${c[0]}">${price}<div class="rule w-full my-4"></div><p class="text-[13px] font-semibold leading-snug" style="color:${c[1]}">Harga Setelah Diskon: Chat WA untuk hitung sesuai jumlah</p></div>
+<div>${det}</div>
+<a href="${wa('Halo Sales Alderon Bandung, saya mau pesan '+p.n)}" target="_blank" rel="noopener" class="mt-auto btn btn-wa w-full px-6 py-4 text-[15px]">Pesan via WhatsApp</a>
+</div></article>`}).join('');
+document.getElementById('hero').src=FOTO.hero;
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('#pills .pill').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#pills .pill').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
